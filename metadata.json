@@ -1,0 +1,6 @@
+{
+  "name": "Güvenli Evim: Küçük Dedektif, Büyük Görev!",
+  "description": "Özel gereksinimli bireyler için sesli yönlendirmeli ve etkileşimli ev güvenliği eğitim oyunu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
